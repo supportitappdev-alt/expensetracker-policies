@@ -1,6 +1,6 @@
 # Privacy Policy — Centora: Expense Tracker
 
-_Last updated: 26 November 2026_
+_Last updated: 2 December 2026_
 
 Centora: Expense Tracker ("the app", "we") helps you record and understand your personal spending. This policy explains what data the app handles, why, and the choices you have. See also our [Terms of Use](terms.html).
 
@@ -56,7 +56,7 @@ Data is sent over encrypted connections (HTTPS/TLS). Firestore security rules al
 
 ## 5. Retention and deletion
 
-Your data is kept while your account exists. A shared trip is kept until its owner deletes it. If you leave a trip, or delete your account, your account is unlinked from the trip, but your name and the amounts stay in it so your friends' sums stay right (ask the trip's owner to remove or rename you, or to delete the trip). The developer may set a limit on how long expenses are kept for everyone (for example, the last 365 days): expenses older than that are then deleted automatically from your account, oldest first, by your own app when it opens or when you add expenses. Lent/borrowed entries, subscriptions, categories and budgets are not affected. Export your data (Settings → Export) if you want a copy of older expenses.
+Your data is kept while your account exists. A shared trip is kept until its owner deletes it. If you leave a trip, or delete your account, your account is unlinked from the trip, but your name and the amounts stay in it so your friends' sums stay right (ask the trip's owner to remove or rename you, or to delete the trip). The developer may set a limit on how long expenses are kept for everyone (for example, the last 365 days). It applies only to expenses dated on or after the day the limit is switched on: expenses you already had before that day are never deleted by it. Expenses covered by the limit that become older than it are deleted automatically from your account, oldest first, by your own app when it opens or when you add expenses. Lent/borrowed entries, subscriptions, categories and budgets are not affected. Export your data (Settings → Export) if you want a copy of older expenses.
 
 You can delete your account and **all** your data at any time:
 
