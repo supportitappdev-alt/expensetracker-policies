@@ -1,4 +1,4 @@
-# Roz Ka Kharcha: Expense AI
+# Centora: Expense Tracker
 
 _Your Finance, Simplified._
 
