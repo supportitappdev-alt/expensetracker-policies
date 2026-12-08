@@ -1,12 +1,12 @@
-# Delete your ExpenseTracker account
+# Delete your Centora account
 
-You can permanently delete your ExpenseTracker account and all data linked to it.
+You can permanently delete your Centora account and all data linked to it.
 
 ## Option 1 — In the app (fastest)
 
-1. Open **ExpenseTracker**.
-2. Go to **Settings** and scroll to the bottom.
-3. Tap **Delete account**, type **DELETE**, and confirm with your Google account.
+1. Open **Centora**.
+2. Go to **Settings** and tap **Delete** on the account card at the top.
+3. Type **DELETE**, tap **Delete**, and confirm with your Google account.
 
 This immediately and permanently deletes:
 
@@ -14,10 +14,15 @@ This immediately and permanently deletes:
 - all expenses, categories, subscriptions, money lent/borrowed, budgets, goals, settings, your activity summary and policy acceptance stored on our servers,
 - the app's data on that phone (preferences, detected payments, reminders).
 
+Deleting your account does not cancel a Google Play subscription: cancel that in Google Play.
+
 ## Option 2 — Without the app
 
-Email **supportitappdev@gmail.com** from the Google account you use in ExpenseTracker, with the subject **"Delete my ExpenseTracker account"**. We will delete the account and all its data within **30 days** and confirm by email.
+Email **supportitappdev@gmail.com** from the Google account you use in Centora, with the subject **"Delete my Centora account"**. We will delete the account and all its data within **30 days** and confirm by email.
 
 ## What is kept
 
-Nothing. We do not keep backups of deleted accounts. Files you exported yourself (CSV/PDF) stay wherever you saved them.
+- **Shared trips:** you are taken out of every trip, but your name and the amounts stay in trips with other members so their sums stay right (ask the trip's owner to remove or rename you, or to delete the trip). Trips where you were the only member are deleted.
+- **A short deletion note:** only your account ID and the time (no name, email or other data), so the developer's admin view stops listing the account. It is deleted when the admin view next updates; after that only the developer's own phone remembers the account ID.
+
+Nothing else. We do not keep backups of deleted accounts. Files you exported yourself (CSV/PDF/Excel) stay wherever you saved them.
