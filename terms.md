@@ -1,6 +1,6 @@
 # Terms of Use — Centora: Expense Tracker
 
-_Last updated: 26 November 2026_
+_Last updated: 8 December 2026_
 
 These terms apply when you use the Centora: Expense Tracker Android app ("the app"), made by its independent developer ("we", "us"). By creating an account or using the app you agree to them and to our [Privacy Policy](privacy-policy.html). If you don't agree, please don't use the app.
 
@@ -44,11 +44,11 @@ Charts, forecasts, budgets, insights and suggestions are estimates to help you u
 
 ## 6. Your data
 
-Your data stays yours. How we handle it is explained in the [Privacy Policy](privacy-policy.html). You can delete your account and all its data at any time from Settings → Delete account, or by following the [Delete your account](delete-account.html) steps.
+Your data stays yours. How we handle it is explained in the [Privacy Policy](privacy-policy.html). You can delete your account and all its data at any time from Settings → Delete (on the account card at the top), or by following the [Delete your account](delete-account.html) steps.
 
 **Currency.** Amounts are shown in the currency you choose on the first screen or in Settings → Currency (the only places it can be changed). The app doesn't convert between currencies: changing it keeps every number you entered as it is and only changes the symbol and how numbers are grouped. Suggestions such as auto-detecting UPI payments are offered only when you use the Indian rupee.
 
-**Reports.** You can export your expenses as PDF or Excel reports (with charts) from Settings → Export, and share a trip's report with its members. Reports always show full amounts, even if you hide amounts in the app. Once you save or share a report, it's a file on your phone or in the app you sent it to, and we can't change or delete it.
+**Reports.** You can export your expenses as PDF or Excel reports (with charts) from Settings → Export data, and share a trip's report with its members. Reports always show full amounts, even if you hide amounts in the app. Once you save or share a report, it's a file on your phone or in the app you sent it to, and we can't change or delete it.
 
 **Shared trips.** Trips are for splitting costs among friends. Everything in a trip can be seen by everyone who joined it with its invite link or code, so share the invite only with the people on the trip. The trip's admins add and change the amounts and can make other members admin; everyone else can only see it. The settle-up ("who pays whom") is a calculation from the amounts entered: check it with your friends. Each member sees a trip's amounts in the currency they chose in their own app, so agree on the currency with your friends before adding amounts. Payments between you happen outside the app, and we are not part of them.
 

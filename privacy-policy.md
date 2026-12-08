@@ -56,16 +56,16 @@ Data is sent over encrypted connections (HTTPS/TLS). Firestore security rules al
 
 ## 5. Retention and deletion
 
-Your data is kept while your account exists. A shared trip is kept until its owner deletes it. If you leave a trip, or delete your account, your account is unlinked from the trip, but your name and the amounts stay in it so your friends' sums stay right (ask the trip's owner to remove or rename you, or to delete the trip). The developer may set a limit on how long expenses are kept for everyone (for example, the last 365 days). It applies only to expenses dated on or after the day the limit is switched on: expenses you already had before that day are never deleted by it. Expenses covered by the limit that become older than it are deleted automatically from your account, oldest first, by your own app when it opens or when you add expenses. Lent/borrowed entries, subscriptions, categories and budgets are not affected. Export your data (Settings → Export) if you want a copy of older expenses.
+Your data is kept while your account exists. A shared trip is kept until its owner deletes it. If you leave a trip, or delete your account, your account is unlinked from the trip, but your name and the amounts stay in it so your friends' sums stay right (ask the trip's owner to remove or rename you, or to delete the trip). The developer may set a limit on how long expenses are kept for everyone (for example, the last 365 days). It applies only to expenses dated on or after the day the limit is switched on: expenses you already had before that day are never deleted by it. Expenses covered by the limit that become older than it are deleted automatically from your account, oldest first, by your own app when it opens or when you add expenses. Lent/borrowed entries, subscriptions, categories and budgets are not affected. Export your data (Settings → Export data) if you want a copy of older expenses.
 
 You can delete your account and **all** your data at any time:
 
-- **In the app:** Settings → **Delete account**. This permanently deletes everything in your account from our servers, deletes your Firebase user, and clears the app's data on your phone.
+- **In the app:** Settings → **Delete** on the account card at the top, then confirm. This permanently deletes everything in your account from our servers, deletes your Firebase user, and clears the app's data on your phone.
 - Deleting your account also takes you out of every shared trip (see above); trips where you were the only member are deleted.
 - So the developer's admin view can stop listing your account without re-reading every account, deleting it leaves a short note with **only your account ID and the time** (no name, email or other data). The note is deleted as soon as the admin view next updates its user list; after that, only the developer's own phone remembers the account ID, so the deleted account isn't listed again.
 - **Without the app:** follow the steps on the [Delete your account page](https://supportitappdev-alt.github.io/expensetracker-policies/delete-account.html).
 
-Deletion is permanent and cannot be undone. You can export your data first from Settings → Export.
+Deletion is permanent and cannot be undone. You can export your data first from Settings → Export data.
 
 ## 6. Permissions the app uses
 
