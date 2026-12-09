@@ -1,6 +1,6 @@
 # Privacy Policy — Centora: Expense Tracker
 
-_Last updated: 8 December 2026_
+_Last updated: 9 December 2026_
 
 Centora: Expense Tracker ("the app", "we") helps you record and understand your personal spending. This policy explains what data the app handles, why, and the choices you have. See also our [Terms of Use](terms.html).
 
@@ -63,6 +63,7 @@ You can delete your account and **all** your data at any time:
 - **In the app:** Settings → **Delete** on the account card at the top, then confirm. This permanently deletes everything in your account from our servers, deletes your Firebase user, and clears the app's data on your phone.
 - Deleting your account also takes you out of every shared trip (see above); trips where you were the only member are deleted.
 - So the developer's admin view can stop listing your account without re-reading every account, deleting it leaves a short note with **only your account ID and the time** (no name, email or other data). The note is deleted as soon as the admin view next updates its user list; after that, only the developer's own phone remembers the account ID, so the deleted account isn't listed again.
+- **Free trial record:** when you first sign in, the app saves a one-way code made from your email address (a SHA-256 hash, which can't be turned back into the email), the date your free trial started and whether the account ever had a paid plan. This record is **kept after you delete your account**, so that signing up again with the same Google account continues the original trial instead of starting a new one. It holds nothing else (no name, expenses or other data) and is used only for this.
 - **Without the app:** follow the steps on the [Delete your account page](https://supportitappdev-alt.github.io/expensetracker-policies/delete-account.html).
 
 Deletion is permanent and cannot be undone. You can export your data first from Settings → Export data.

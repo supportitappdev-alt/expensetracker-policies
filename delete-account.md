@@ -24,5 +24,6 @@ Email **supportitappdev@gmail.com** from the Google account you use in Centora, 
 
 - **Shared trips:** you are taken out of every trip, but your name and the amounts stay in trips with other members so their sums stay right (ask the trip's owner to remove or rename you, or to delete the trip). Trips where you were the only member are deleted.
 - **A short deletion note:** only your account ID and the time (no name, email or other data), so the developer's admin view stops listing the account. It is deleted when the admin view next updates; after that only the developer's own phone remembers the account ID.
+- **A free trial record:** a one-way code made from your email address (it can't be turned back into the email), the date your free trial started and whether you ever paid, so signing up again with the same Google account continues the original trial instead of starting a new one.
 
 Nothing else. We do not keep backups of deleted accounts. Files you exported yourself (CSV/PDF/Excel) stay wherever you saved them.

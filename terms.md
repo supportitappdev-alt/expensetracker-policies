@@ -1,6 +1,6 @@
 # Terms of Use — Centora: Expense Tracker
 
-_Last updated: 8 December 2026_
+_Last updated: 9 December 2026_
 
 These terms apply when you use the Centora: Expense Tracker Android app ("the app"), made by its independent developer ("we", "us"). By creating an account or using the app you agree to them and to our [Privacy Policy](privacy-policy.html). If you don't agree, please don't use the app.
 
@@ -26,7 +26,7 @@ Please don't misuse the app — for example by trying to access other people's d
 
 ## 4. Free trial and subscription
 
-- New accounts get a **30-day free trial** with full access, no payment needed. On the free trial the app may show a short video ad (Google AdMob) after a few expenses; we may also show these ads to accounts with free access or a paid plan. See the [Privacy Policy](privacy-policy.html).
+- New accounts get a **30-day free trial** with full access, no payment needed. There is **one free trial per Google account**: deleting the account and signing up again with the same Google account continues the original trial (and a past paid plan still counts). On the free trial the app may show a short video ad (Google AdMob) after a few expenses; we may also show these ads to accounts with free access or a paid plan. See the [Privacy Policy](privacy-policy.html).
 - **Free days for videos:** when the app offers it, you can watch short video ads to get free days (how many videos give how many days is shown in the app), up to the daily limit shown in the app. This is open to every account, including during or after a paid plan or free access; days earned then count from the day you earn them. Free days have no cash value, can't be transferred, and we may change or stop this offer at any time.
 - After the trial, using the app needs a **monthly or yearly subscription**. Current prices are shown in the app and in Google Play before you subscribe (in your local currency).
 - Prices are charged by Google Play in your Google Play country's currency. The currency you pick in the app (Settings → Currency) only changes how the app shows your own amounts, not what you pay.
